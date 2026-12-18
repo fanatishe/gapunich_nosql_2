@@ -1,0 +1,17 @@
+.env
+.env.*
+!.env.example
+.kaggle/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+data/
+embeddings/
+*.log
+.DS_Store
+
+# Large source dataset and local run artifacts
+arxiv-metadata-oai-snapshot.json
+kaggle.json
+logs/

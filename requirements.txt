@@ -1,0 +1,13 @@
+pinecone-client==4.1.0
+sentence-transformers==3.0.1
+rank-bm25==0.2.2
+kaggle==1.6.14
+pandas==3.0.3
+numpy==2.4.6
+tqdm==4.66.4
+pyarrow==23.0.1
+python-dotenv==1.0.1
+# SPECTER2 requires task adapters and CLS pooling; these are used by scripts/common.py.
+adapters>=1.2.0,<2.0.0
+transformers>=4.51.3,<5.0
+torch>=2.6.0
